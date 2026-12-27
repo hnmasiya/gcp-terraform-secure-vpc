@@ -51,3 +51,11 @@ The standalone repository should not be interpreted as proof of a deployed produ
 Cybersecurity · Cloud Security · Infrastructure Security
 
 [Main cybersecurity portfolio](https://github.com/hnmasiya/cybersecurity-portfolio) · [GitHub profile](https://github.com/hnmasiya)
+
+## Lab write-up
+
+**What I tested:** a Terraform design for a three-subnet network (load balancer, application, database) with Cloud NAT for the application subnet.
+
+**What I found:** this is a design, not a deployed environment. `security.tf` adds tier-to-tier firewall rules, logged denial of other inbound traffic and a least-privilege application service account.
+
+**What I'd fix next:** run `terraform validate` and `terraform plan` against a test project and add the output. This has not been done yet.
